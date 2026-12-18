@@ -1,0 +1,6 @@
+{
+  "name": "Linden Table POS",
+  "description": "Calm, touch-friendly restaurant point-of-sale with photo ordering, happy-hour discounts, kitchen display, reservations and waitlist, sold-out inventory controls, and printable end-of-day reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
